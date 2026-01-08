@@ -1,0 +1,61 @@
+
+body{
+  text-align: center;
+}
+
+#Start{
+  height: 50px;
+  width: 200px;
+}
+
+#Stop{
+  height: 50px;
+  width: 200px;
+}
+#myDisplay{
+  display: flex;
+  flex-direction: end;
+}
+
+#myP{
+  font-size: 5rem;
+}
+
+
+
+
+
+
+
+#Start{
+  display: none;
+}
+#Stop{
+  display: none;
+}
+
+#displayText{
+  text-align: center;
+  position: relative;
+  color:rgb(160, 165, 169);
+  font-size: 1.4rem;
+  bottom: 50px
+  
+
+}
+
+#mainInput{
+  width: 1800px;
+  height: 32px;
+  text-align: center;
+  font-size:0.1rem;
+  
+}
+
+#capsDisplay{
+  background-color: rgb(39, 210, 39);
+  position: relative;
+  width: 100px;
+  left: 900px;
+  bottom: 150px
+}
